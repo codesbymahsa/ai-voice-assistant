@@ -1,0 +1,26 @@
+[project]
+name = "ai-voice-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "thedownsideup", email = "mahsa.esk77@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "av>=19,<20",
+    "edge-tts>=7.4.2",
+    "faster-whisper>=1.2.1",
+    "langchain-google-genai>=4.5.3",
+    "openai>=3.61.0",
+    "python-dotenv>=1.2.4",
+    "sounddevice>=0.5.6",
+    "soundfile>=0.14.0",
+]
+
+[project.scripts]
+ai-voice-assistant = "ai_voice_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

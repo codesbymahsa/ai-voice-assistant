@@ -1,0 +1,62 @@
+# --- Secrets / environment ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# Testing / type checking / linting caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# --- IDEs / editors ---
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Voice assistant artifacts ---
+# Generated / recorded audio
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+# Downloaded models (e.g. faster-whisper)
+models/
+*.bin
+
+# Logs
+*.log
+logs/
